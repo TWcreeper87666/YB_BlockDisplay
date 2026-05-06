@@ -470,7 +470,7 @@ system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
         if (english) {
             helpMsg =
                 "§e--- YB Block Display Help ---\n" +
-                    "§aAuthor: §fTWcreeper876647\n" +
+                    "§aAuthor: §fTWcreeper8766\n" +
                     "§dAvailable params:\n" +
                     "§bPosition: §fxpos, ypos, zpos\n" +
                     "§bRotation: §fxrot, yrot, zrot\n" +
@@ -496,7 +496,7 @@ system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
         else {
             helpMsg =
                 "§e--- YB 方塊展示幫助資訊 ---\n" +
-                    "§a作者: §fTWcreeper876647\n" +
+                    "§a作者: §fTWcreeper8766\n" +
                     "§d可用參數:\n" +
                     "§b座標位置: §fxpos, ypos, zpos\n" +
                     "§b旋轉角度: §fxrot, yrot, zrot\n" +
