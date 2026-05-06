@@ -1,0 +1,142 @@
+{
+	"format_version": "1.26.10",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "minecraft:fox",
+			"spawn_category": "creature",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"properties": {
+				"yb:editor": {
+					"type": "bool",
+					"default": false,
+					"client_sync": true
+				},
+				"yb:xpos": {
+					"type": "float",
+					"range": [
+						-1000.0,
+						1000.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:ypos": {
+					"type": "float",
+					"range": [
+						-1000.0,
+						1000.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:zpos": {
+					"type": "float",
+					"range": [
+						-1000.0,
+						1000.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:xrot": {
+					"type": "float",
+					"range": [
+						-360.0,
+						360.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:yrot": {
+					"type": "float",
+					"range": [
+						-360.0,
+						360.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:zrot": {
+					"type": "float",
+					"range": [
+						-360.0,
+						360.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:scale": {
+					"type": "float",
+					"range": [
+						0.0,
+						100.0
+					],
+					"default": 1.0,
+					"client_sync": true
+				},
+				"yb:xzscale": {
+					"type": "float",
+					"range": [
+						0.0,
+						100.0
+					],
+					"default": 1.0,
+					"client_sync": true
+				},
+				"yb:yscale": {
+					"type": "float",
+					"range": [
+						0.0,
+						100.0
+					],
+					"default": 1.0,
+					"client_sync": true
+				},
+				"yb:xbasepos": {
+					"type": "float",
+					"range": [
+						-1000.0,
+						1000.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:ybasepos": {
+					"type": "float",
+					"range": [
+						-1000.0,
+						1000.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				},
+				"yb:zbasepos": {
+					"type": "float",
+					"range": [
+						-1000.0,
+						1000.0
+					],
+					"default": 0.0,
+					"client_sync": true
+				}
+			}
+		},
+		"components": {
+			"minecraft:is_hidden_when_invisible": {},
+			"minecraft:collision_box": {
+				"width": 0,
+				"height": 0
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"cause": "all",
+						"deals_damage": "no"
+					}
+				]
+			},
+			"minecraft:conditional_bandwidth_optimization": {}
+		}
+	}
+}

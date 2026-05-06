@@ -1,0 +1,29 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "YB Block Display",
+		"description": "by TWc",
+		"uuid": "7374a47c-1679-49e7-823a-1df6b939a113",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 26, 0]
+	},
+	"modules": [
+		{
+			"uuid": "ba7cee82-db22-40a7-8a89-71480b6d5a47",
+			"version": [1, 0, 0],
+			"type": "script",
+			"language": "javascript",
+			"entry": "scripts/dist/index.js"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.6.0"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.0.0"
+		}
+	]
+}
